@@ -219,7 +219,7 @@ export function PublicLayout() {
               <h4 className="text-sm font-bold uppercase tracking-wider text-white">Hubungi Kami</h4>
               <ul className="mt-4 space-y-2.5 text-sm text-slate-400">
                 <li>{settings?.general.email || 'hello@alfizarstudio.com'}</li>
-                <li>{settings?.general.phone || '+62 812-3456-7890'}</li>
+                <li>{settings?.general.phone || '+62 895-6160-74556'}</li>
                 <li>{settings?.general.address || 'Jakarta Selatan, Indonesia'}</li>
                 <li>{settings?.general.working_hours || 'Senin - Jumat, 09.00 - 18.00 WIB'}</li>
               </ul>

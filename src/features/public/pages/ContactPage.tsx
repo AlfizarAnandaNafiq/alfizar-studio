@@ -75,7 +75,7 @@ export function ContactPage() {
                   <div>
                     <p className="text-xs text-slate-400">Telepon / WhatsApp</p>
                     <p className="font-semibold text-white">
-                      {general?.phone || '+62 812-3456-7890'}
+                      {general?.phone || '+62 895-6160-74556'}
                     </p>
                   </div>
                 </li>
@@ -143,7 +143,7 @@ export function ContactPage() {
                 <div className="grid gap-4 sm:grid-cols-2">
                   <Input
                     label="Nomor WhatsApp"
-                    placeholder="081234567890"
+                    placeholder="0895616074556"
                     error={errors.phone?.message}
                     required
                     {...register('phone')}

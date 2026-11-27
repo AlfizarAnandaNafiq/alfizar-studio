@@ -119,7 +119,7 @@ export function RegisterPage() {
                   <div className="grid gap-4 sm:grid-cols-2">
                     <Input
                       label="No. WhatsApp / HP"
-                      placeholder="081234567890"
+                      placeholder="0895616074556"
                       error={errors.phone?.message}
                       required
                       {...register('phone')}

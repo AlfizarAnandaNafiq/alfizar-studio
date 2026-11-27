@@ -86,8 +86,8 @@ describe('Alfizar Studio Schemas & Utilities', () => {
       'Tailwind CSS',
     ]);
     expect(formatCurrency(2500000)).toContain('2.500.000');
-    expect(buildWhatsAppUrl('Halo Studio', '+62 812-3456-7890')).toBe(
-      'https://wa.me/6281234567890?text=Halo%20Studio'
+    expect(buildWhatsAppUrl('Halo Studio', '+62 895-6160-74556')).toBe(
+      'https://wa.me/62895616074556?text=Halo%20Studio'
     );
   });
 });
