@@ -85,6 +85,28 @@ BEGIN
     RETURN NEW;
   END IF;
 
+  -- Allow transition of payment_status to 'pending_verification' when customer submits payment proof
+  IF OLD.payment_status = 'unpaid' AND NEW.payment_status = 'pending_verification' THEN
+    IF NEW.order_number IS DISTINCT FROM OLD.order_number
+      OR NEW.customer_id IS DISTINCT FROM OLD.customer_id
+      OR NEW.base_price IS DISTINCT FROM OLD.base_price
+      OR NEW.discount_amount IS DISTINCT FROM OLD.discount_amount
+      OR NEW.quoted_price IS DISTINCT FROM OLD.quoted_price
+      OR NEW.final_price IS DISTINCT FROM OLD.final_price
+      OR NEW.status IS DISTINCT FROM OLD.status
+      OR NEW.admin_notes IS DISTINCT FROM OLD.admin_notes
+      OR NEW.assigned_admin_id IS DISTINCT FROM OLD.assigned_admin_id
+      OR NEW.completed_at IS DISTINCT FROM OLD.completed_at
+      OR NEW.cancelled_at IS DISTINCT FROM OLD.cancelled_at
+      OR NEW.deleted_at IS DISTINCT FROM OLD.deleted_at
+    THEN
+      RAISE EXCEPTION 'Unauthorized: Customers cannot modify order pricing or workflow status.'
+        USING ERRCODE = '42501';
+    END IF;
+
+    RETURN NEW;
+  END IF;
+
   -- Block customer from modifying protected commercial or workflow columns
   IF NEW.order_number IS DISTINCT FROM OLD.order_number
     OR NEW.customer_id IS DISTINCT FROM OLD.customer_id
