@@ -52,10 +52,9 @@ export function PublicLayout() {
                 to={item.to}
                 end={item.to === '/'}
                 className={({ isActive }) =>
-                  `rounded-xl px-3.5 py-2 text-sm font-semibold transition-colors ${
-                    isActive
-                      ? 'bg-electric-50 text-electric-700'
-                      : 'text-navy-800 hover:bg-slate-100 hover:text-navy-950'
+                  `rounded-xl px-3.5 py-2 text-sm font-semibold transition-colors ${isActive
+                    ? 'bg-electric-50 text-electric-700'
+                    : 'text-navy-800 hover:bg-slate-100 hover:text-navy-950'
                   }`
                 }
               >
@@ -114,8 +113,7 @@ export function PublicLayout() {
                   end={item.to === '/'}
                   onClick={() => setMobileOpen(false)}
                   className={({ isActive }) =>
-                    `rounded-xl px-3.5 py-2.5 text-sm font-semibold ${
-                      isActive ? 'bg-electric-50 text-electric-700' : 'text-navy-800 hover:bg-slate-100'
+                    `rounded-xl px-3.5 py-2.5 text-sm font-semibold ${isActive ? 'bg-electric-50 text-electric-700' : 'text-navy-800 hover:bg-slate-100'
                     }`
                   }
                 >
@@ -218,10 +216,10 @@ export function PublicLayout() {
             <div>
               <h4 className="text-sm font-bold uppercase tracking-wider text-white">Hubungi Kami</h4>
               <ul className="mt-4 space-y-2.5 text-sm text-slate-400">
-                <li>{settings?.general.email || 'hello@alfizarstudio.com'}</li>
-                <li>{settings?.general.phone || '+62 895-6160-74556'}</li>
-                <li>{settings?.general.address || 'Jakarta Selatan, Indonesia'}</li>
-                <li>{settings?.general.working_hours || 'Senin - Jumat, 09.00 - 18.00 WIB'}</li>
+                <li>alfizarananda81@gmail.com</li>
+                <li>+62 895-6160-74556</li>
+                <li>Banda Aceh, Indonesia</li>
+                <li>Senin - Sabtu, 09.00 - 18.00 WIB</li>
               </ul>
             </div>
           </div>

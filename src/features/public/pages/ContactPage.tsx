@@ -66,7 +66,7 @@ export function ContactPage() {
                   <div>
                     <p className="text-xs text-slate-400">Email Resmi</p>
                     <p className="font-semibold text-white">
-                      {general?.email || 'hello@alfizarstudio.com'}
+                      alfizarananda81@gmail.com
                     </p>
                   </div>
                 </li>
@@ -75,7 +75,7 @@ export function ContactPage() {
                   <div>
                     <p className="text-xs text-slate-400">Telepon / WhatsApp</p>
                     <p className="font-semibold text-white">
-                      {general?.phone || '+62 895-6160-74556'}
+                      +62 895-6160-74556
                     </p>
                   </div>
                 </li>
@@ -84,7 +84,7 @@ export function ContactPage() {
                   <div>
                     <p className="text-xs text-slate-400">Lokasi</p>
                     <p className="font-semibold text-white">
-                      {general?.address || 'Jakarta Selatan, Indonesia'}
+                      Banda Aceh, Indonesia
                     </p>
                   </div>
                 </li>
@@ -93,7 +93,7 @@ export function ContactPage() {
                   <div>
                     <p className="text-xs text-slate-400">Jam Operasional</p>
                     <p className="font-semibold text-white">
-                      {general?.working_hours || 'Senin - Jumat, 09.00 - 18.00 WIB'}
+                      Senin - Sabtu, 09.00 - 18.00 WIB
                     </p>
                   </div>
                 </li>
